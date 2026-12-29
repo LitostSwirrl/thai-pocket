@@ -1,0 +1,32 @@
+{
+  "name": "Thai Pocket — 泰國在地即用泰語同伴",
+  "short_name": "Thai Pocket",
+  "description": "全泰國旅行現場即用泰語：雙軌情境標籤、離線男聲語音、全螢幕泰文大字卡與我的地址字卡。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F4EE",
+  "theme_color": "#1E3A5F",
+  "orientation": "any",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

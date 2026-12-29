@@ -1,0 +1,446 @@
+[
+  {
+    "id": "transport-go-here",
+    "zh": "請載我去這個地方（搭配地圖）",
+    "thai": "ไปที่นี่ครับ",
+    "roman": "pai thîi-nîi khráp",
+    "tip": "上車前先開好 Google Maps 泰文地址或「我的字卡」，搭配這句最清楚。",
+    "tags": ["transport", "direction"],
+    "keywords": ["去這裡", "地址", "載我去", "計程車", "嘟嘟車", "Grab"],
+    "featured": true
+  },
+  {
+    "id": "transport-meter",
+    "zh": "請照跳錶計費",
+    "thai": "เปิดมิเตอร์ด้วยครับ",
+    "roman": "pòet mí-tôe dûai khráp",
+    "tip": "曼谷路邊攔計程車（Taxi）上車第一句先確認，不願跳錶直接換下一台即可。",
+    "tags": ["transport", "pay"],
+    "keywords": ["跳錶", "計程車", "taxi", "meter", "喊價"],
+    "featured": true
+  },
+  {
+    "id": "transport-directions",
+    "zh": "停在這裡就好",
+    "thai": "จอดตรงนี้เลยครับ",
+    "roman": "jàawt trong-níi loei khráp",
+    "tip": "搭計程車、雙條車或嘟嘟車接近目的地時即時指引司機。",
+    "tags": ["transport", "direction"],
+    "keywords": ["直走", "左轉", "右轉", "迴轉", "停車", "下車", "靠邊"],
+    "featured": true,
+    "options": [
+      {
+        "id": "dir-stop-here",
+        "label": "停這裡",
+        "zh": "停在這裡就好",
+        "thai": "จอดตรงนี้เลยครับ",
+        "roman": "jàawt trong-níi loei khráp"
+      },
+      {
+        "id": "dir-straight",
+        "label": "直走",
+        "zh": "繼續直走",
+        "thai": "ตรงไปครับ",
+        "roman": "trong pai khráp"
+      },
+      {
+        "id": "dir-left",
+        "label": "左轉",
+        "zh": "前面左轉",
+        "thai": "เลี้ยวซ้ายครับ",
+        "roman": "líao sáai khráp"
+      },
+      {
+        "id": "dir-right",
+        "label": "右轉",
+        "zh": "前面右轉",
+        "thai": "เลี้ยวขวาครับ",
+        "roman": "líao khwǎa khráp"
+      },
+      {
+        "id": "dir-uturn",
+        "label": "迴轉",
+        "zh": "請在前面迴轉",
+        "thai": "กลับรถข้างหน้าครับ",
+        "roman": "klàp rót khâang-nâa khráp"
+      }
+    ]
+  },
+  {
+    "id": "transport-how-much-to-go",
+    "zh": "去這裡大概多少錢？",
+    "thai": "ไปที่นี่ประมาณเท่าไหร่ครับ",
+    "roman": "pai thîi-nîi prà-maan thâo-rài khráp",
+    "tip": "搭嘟嘟車、雙條車或非跳錶車務必上車前先談好總價。",
+    "tags": ["transport", "pay"],
+    "keywords": ["車資", "多少錢", "嘟嘟車", "雙條車", "議價"]
+  },
+  {
+    "id": "transport-stop-ahead",
+    "zh": "停在前面那邊就可以",
+    "thai": "จอดข้างหน้านี้ครับ",
+    "roman": "jàawt khâang-nâa níi khráp",
+    "tip": "快到飯店或巷口時提前幾十公尺跟司機說。",
+    "tags": ["transport", "direction"],
+    "keywords": ["前面停", "下車", "快到了"]
+  },
+  {
+    "id": "transport-stop-roadside",
+    "zh": "靠路邊停就好",
+    "thai": "จอดข้างทางได้เลยครับ",
+    "roman": "jàawt khâang-thaang dâi loei khráp",
+    "tip": "塞車或巷子不好進時，讓司機靠邊放人最方便。",
+    "tags": ["transport", "direction"],
+    "keywords": ["路邊", "靠邊停", "不用開進去"]
+  },
+  {
+    "id": "transport-highway",
+    "zh": "要走高速公路嗎？（過路費）",
+    "thai": "ขึ้นทางด่วนไหมครับ",
+    "roman": "khûen thaang-dùan mǎi khráp",
+    "tip": "曼谷市區往返機場常走高速公路，過路費由乘客另付現金（備好 50–100 銖鈔票）。",
+    "tags": ["transport", "pay", "direction"],
+    "keywords": ["高速公路", "過路費", "機場", "tollway"]
+  },
+  {
+    "id": "transport-how-long",
+    "zh": "還要多久才會到？",
+    "thai": "อีกนานไหมกว่าจะถึงครับ",
+    "roman": "ìik naan mǎi kwàa jà thǔeng khráp",
+    "tip": "遇上曼谷塞車或搭長途車時確認時間。",
+    "tags": ["transport", "direction"],
+    "keywords": ["多久到", "還要多久", "塞車", "時間"]
+  },
+  {
+    "id": "transport-open-trunk",
+    "zh": "請幫我開後車廂",
+    "thai": "ช่วยเปิดท้ายรถหน่อยครับ",
+    "roman": "chûai pòet tháai-rót nàwy khráp",
+    "tip": "上下車放取大型行李箱時使用。",
+    "tags": ["transport", "help"],
+    "keywords": ["後車廂", "行李", "放行李", "機場"]
+  },
+  {
+    "id": "transport-ac-stronger",
+    "zh": "冷氣可以幫我開強一點嗎？",
+    "thai": "ช่วยเร่งแอร์หน่อยครับ",
+    "roman": "chûai rêng ae nàwy khráp",
+    "tip": "泰國大熱天上車後座常覺得熱，這樣講非常禮貌。",
+    "tags": ["transport", "custom", "help"],
+    "keywords": ["冷氣", "空調", "好熱"]
+  },
+  {
+    "id": "transport-drive-slower",
+    "zh": "不好意思，請開慢一點",
+    "thai": "ช่วยขับช้าๆ หน่อยครับ",
+    "roman": "chûai khàp cháa-cháa nàwy khráp",
+    "tip": "遇上開太快的司機或山路容易暈車時使用。",
+    "tags": ["transport", "help", "emergency"],
+    "keywords": ["開慢一點", "太快", "安全", "暈車"]
+  },
+  {
+    "id": "transport-grab-pickup",
+    "zh": "我是叫 Grab 的乘客",
+    "thai": "ผมเรียกแกร็บครับ",
+    "roman": "phǒm rîak kràep khráp",
+    "tip": "在商場或夜市接送點確認是不是自己叫的車。",
+    "tags": ["transport", "social"],
+    "keywords": ["Grab", "Bolt", "叫車", "司機"]
+  },
+  {
+    "id": "transport-waiting-entrance",
+    "zh": "我在正門口等你",
+    "thai": "ผมรออยู่หน้าทางเข้าครับ",
+    "roman": "phǒm raaw yùu nâa thaang-khâo khráp",
+    "tip": "和叫車司機或包車司機約在門口碰面時非常實用。",
+    "tags": ["transport", "direction"],
+    "keywords": ["門口", "等你", "上車點", "Grab"]
+  },
+  {
+    "id": "transport-station-where",
+    "zh": "請問 BTS 捷運站在哪裡？",
+    "thai": "สถานี BTS อยู่ไหนครับ",
+    "roman": "sà-thǎa-nii BTS yùu nǎi khráp",
+    "tip": "在曼谷問路時，直接講 BTS / MRT 當地人都懂。",
+    "tags": ["transport", "direction", "help"],
+    "keywords": ["捷運", "地鐵", "BTS", "MRT", "機場快線", "公車站", "問路"],
+    "options": [
+      {
+        "id": "st-bts",
+        "label": "BTS 捷運",
+        "zh": "請問 BTS 捷運站在哪裡？",
+        "thai": "สถานี BTS อยู่ไหนครับ",
+        "roman": "sà-thǎa-nii BTS yùu nǎi khráp"
+      },
+      {
+        "id": "st-mrt",
+        "label": "MRT 地鐵",
+        "zh": "請問 MRT 地鐵站在哪裡？",
+        "thai": "สถานี MRT อยู่ไหนครับ",
+        "roman": "sà-thǎa-nii MRT yùu nǎi khráp"
+      },
+      {
+        "id": "st-arl",
+        "label": "機場快線",
+        "zh": "請問機場快線在哪裡？",
+        "thai": "แอร์พอร์ตลิงก์อยู่ไหนครับ",
+        "roman": "ae-phàawt-líng yùu nǎi khráp"
+      },
+      {
+        "id": "st-taxi",
+        "label": "計程車排班",
+        "zh": "請問計程車排班處在哪裡？",
+        "thai": "จุดขึ้นแท็กซี่อยู่ไหนครับ",
+        "roman": "jùt khûen tháek-sîi yùu nǎi khráp"
+      },
+      {
+        "id": "st-bus",
+        "label": "公車站",
+        "zh": "請問公車站在哪裡？",
+        "thai": "ป้ายรถเมล์อยู่ไหนครับ",
+        "roman": "pâai rót-mee yùu nǎi khráp"
+      }
+    ]
+  },
+  {
+    "id": "transport-does-this-go",
+    "zh": "這班車有到這裡嗎？",
+    "thai": "คันนี้ไปที่นี่ไหมครับ",
+    "roman": "khan-níi pai thîi-nîi mǎi khráp",
+    "tip": "搭雙條車、渡船或公車前先指著地圖確認方向。",
+    "tags": ["transport", "direction"],
+    "keywords": ["雙條車", "公車", "渡船", "有沒有到"]
+  },
+  {
+    "id": "transport-to-airport",
+    "zh": "我要去機場",
+    "thai": "ไปสนามบินครับ",
+    "roman": "pai sà-nǎam-bin khráp",
+    "tip": "曼谷有兩座機場：蘇凡納布 (สุวรรณภูมิ) 與廊曼 (ดอนเมือง)，記得確認航廈。",
+    "tags": ["transport", "direction"],
+    "keywords": ["機場", "BKK", "DMK", "蘇凡納布", "廊曼", "清邁機場"]
+  },
+  {
+    "id": "transport-walk-minutes",
+    "zh": "走路過去大概幾分鐘？",
+    "thai": "เดินไปประมาณกี่นาทีครับ",
+    "roman": "doen pai prà-maan kìi naa-thii khráp",
+    "tip": "判斷要自己走還是改叫車。",
+    "tags": ["transport", "direction", "numbers"],
+    "keywords": ["走路", "多遠", "幾分鐘", "問路"]
+  },
+  {
+    "id": "market-how-much",
+    "zh": "這個多少錢？",
+    "thai": "อันนี้เท่าไหร่ครับ",
+    "roman": "an-níi thâo-rài khráp",
+    "tip": "夜市、路邊攤、無標價商店最常用，語氣自然有禮。",
+    "tags": ["market", "food", "drink", "store", "pay"],
+    "keywords": ["多少錢", "價錢", "價格", "問價"],
+    "featured": true
+  },
+  {
+    "id": "market-total-how-much",
+    "zh": "全部一共多少錢？",
+    "thai": "ทั้งหมดเท่าไหร่ครับ",
+    "roman": "tháng-mòt thâo-rài khráp",
+    "tip": "挑好數樣商品或點了多道小吃準備付錢時用。",
+    "tags": ["market", "food", "store", "pay"],
+    "keywords": ["全部", "總共", "一共", "結帳", "多少錢"]
+  },
+  {
+    "id": "market-discount",
+    "zh": "可以算便宜一點嗎？",
+    "thai": "ลดหน่อยได้ไหมครับ",
+    "roman": "lót nàwy dâi mǎi khráp",
+    "tip": "適合夜市、恰圖恰或手工藝市集；保持微笑語氣，明碼標價的百貨與超商不議價。",
+    "tags": ["market", "pay"],
+    "keywords": ["殺價", "便宜", "折扣", "議價", "夜市"],
+    "featured": true
+  },
+  {
+    "id": "market-buy-two-discount",
+    "zh": "買兩個可以算便宜一點嗎？",
+    "thai": "ซื้อสองชิ้นลดได้ไหมครับ",
+    "roman": "súe sǎawng chín lót dâi mǎi khráp",
+    "tip": "市集多件合購最容易談到折扣，老闆通常很樂意配合。",
+    "tags": ["market", "pay", "numbers"],
+    "keywords": ["買兩個", "批發", "折扣", "殺價"]
+  },
+  {
+    "id": "market-just-looking",
+    "zh": "我先看看，謝謝",
+    "thai": "ขอดูก่อนนะครับ ขอบคุณครับ",
+    "roman": "khǎaw duu kàawn ná khráp, khàawp-khun khráp",
+    "tip": "微笑委婉婉拒推銷，既客氣又不失禮。",
+    "tags": ["market", "social"],
+    "keywords": ["先看看", "逛逛", "婉拒", "不買"]
+  },
+  {
+    "id": "market-too-expensive",
+    "zh": "有點太貴了",
+    "thai": "แพงไปหน่อยครับ",
+    "roman": "phaeng pai nàwy khráp",
+    "tip": "加上 หน่อย (nàwy，一點點) 語氣緩和許多，不會讓攤販覺得沒面子。",
+    "tags": ["market", "transport", "pay"],
+    "keywords": ["太貴", "貴了", "殺價", "議價"]
+  },
+  {
+    "id": "market-try-on",
+    "zh": "這件可以試穿嗎？",
+    "thai": "ลองใส่ได้ไหมครับ",
+    "roman": "laawng sài dâi mǎi khráp",
+    "tip": "路邊服飾攤不一定都能試穿，先問一聲比較禮貌。",
+    "tags": ["market", "custom"],
+    "keywords": ["試穿", "衣服", "鞋子", "夜市"]
+  },
+  {
+    "id": "market-size-color",
+    "zh": "有大一號的尺寸嗎？",
+    "thai": "มีไซส์ใหญ่กว่านี้ไหมครับ",
+    "roman": "mii sái yài kwàa níi mǎi khráp",
+    "tip": "泰國服飾版型有時偏合身，問尺寸或拿新的一件很常用。",
+    "tags": ["market", "store", "custom"],
+    "keywords": ["尺寸", "大一號", "小一號", "顏色", "全新", "換貨"],
+    "options": [
+      {
+        "id": "sz-bigger",
+        "label": "大一號",
+        "zh": "有大一號的尺寸嗎？",
+        "thai": "มีไซส์ใหญ่กว่านี้ไหมครับ",
+        "roman": "mii sái yài kwàa níi mǎi khráp"
+      },
+      {
+        "id": "sz-smaller",
+        "label": "小一號",
+        "zh": "有小一號的尺寸嗎？",
+        "thai": "มีไซส์เล็กกว่านี้ไหมครับ",
+        "roman": "mii sái lék kwàa níi mǎi khráp"
+      },
+      {
+        "id": "sz-color",
+        "label": "其他顏色",
+        "zh": "有其他顏色嗎？",
+        "thai": "มีสีอื่นไหมครับ",
+        "roman": "mii sǐi ùen mǎi khráp"
+      },
+      {
+        "id": "sz-new",
+        "label": "要全新的",
+        "zh": "有全新未拆封的嗎？",
+        "thai": "มีชิ้นใหม่ไหมครับ",
+        "roman": "mii chín mài mǎi khráp"
+      }
+    ]
+  },
+  {
+    "id": "market-payment-method",
+    "zh": "可以刷信用卡嗎？",
+    "thai": "รับบัตรเครดิตไหมครับ",
+    "roman": "ráp bàt khree-dìt mǎi khráp",
+    "tip": "夜市與小店以現金與 PromptPay 掃碼為主；部分小店刷卡可能有最低消費或 3% 手續費。",
+    "tags": ["market", "food", "drink", "store", "hotel", "massage", "pay"],
+    "keywords": ["刷卡", "信用卡", "PromptPay", "掃碼", "現金", "找零", "大鈔"],
+    "featured": true,
+    "options": [
+      {
+        "id": "pay-card",
+        "label": "刷卡",
+        "zh": "可以刷信用卡嗎？",
+        "thai": "รับบัตรเครดิตไหมครับ",
+        "roman": "ráp bàt khree-dìt mǎi khráp"
+      },
+      {
+        "id": "pay-qr",
+        "label": "QR 掃碼",
+        "zh": "可以掃 QR Code 付款嗎？",
+        "thai": "สแกนจ่ายได้ไหมครับ",
+        "roman": "sà-kaen jàai dâi mǎi khráp",
+        "tip": "泰國幾乎處處支援 PromptPay（部分台灣銀行 App 如全支付／玉山等支援跨境掃碼）。"
+      },
+      {
+        "id": "pay-cash",
+        "label": "只收現金？",
+        "zh": "這裡只收現金嗎？",
+        "thai": "รับแต่เงินสดเหรอครับ",
+        "roman": "ráp tàe ngoen-sòt rǒe khráp"
+      },
+      {
+        "id": "pay-change",
+        "label": "找得開嗎",
+        "zh": "請問找得開嗎？（大鈔）",
+        "thai": "มีเงินทอนไหมครับ",
+        "roman": "mii ngoen thaawn mǎi khráp",
+        "tip": "早上搭計程車或買路邊攤若只有 1000 銖大鈔，先問一聲免得尷尬。"
+      }
+    ]
+  },
+  {
+    "id": "market-bag-choice",
+    "zh": "不用袋子，謝謝",
+    "thai": "ไม่รับถุงครับ",
+    "roman": "mâi ráp thǔng khráp",
+    "tip": "泰國超商與賣場全面減塑，店員結帳時經常問 รับถุงไหม (要袋子嗎)。",
+    "tags": ["market", "store", "custom"],
+    "keywords": ["袋子", "塑膠袋", "環保袋", "不用袋子", "分開裝"],
+    "options": [
+      {
+        "id": "bag-no",
+        "label": "不用袋子",
+        "zh": "不用袋子，謝謝",
+        "thai": "ไม่รับถุงครับ",
+        "roman": "mâi ráp thǔng khráp"
+      },
+      {
+        "id": "bag-yes",
+        "label": "要袋子",
+        "zh": "請給我一個袋子",
+        "thai": "ขอถุงใบหนึ่งครับ",
+        "roman": "khǎaw thǔng bai nùeng khráp"
+      },
+      {
+        "id": "bag-split",
+        "label": "分開裝",
+        "zh": "請幫我分開裝袋",
+        "thai": "ช่วยแยกถุงให้หน่อยครับ",
+        "roman": "chûai yâek thǔng hâi nàwy khráp"
+      }
+    ]
+  },
+  {
+    "id": "market-receipt",
+    "zh": "請給我收據",
+    "thai": "ขอใบเสร็จด้วยครับ",
+    "roman": "khǎaw bai-sèt dûai khráp",
+    "tip": "報帳或核對明細時使用。",
+    "tags": ["market", "food", "store", "hotel", "pay"],
+    "keywords": ["收據", "發票", "明細", "receipt"]
+  },
+  {
+    "id": "market-keep-change",
+    "zh": "零錢不用找了",
+    "thai": "ไม่ต้องทอนครับ",
+    "roman": "mâi tâwng thaawn khráp",
+    "tip": "搭計程車或餐廳給小費時最自然的說法。",
+    "tags": ["transport", "food", "market", "pay"],
+    "keywords": ["不用找", "小費", "零錢"]
+  },
+  {
+    "id": "market-tax-refund",
+    "zh": "請問可以辦理退稅嗎？",
+    "thai": "ขอทำ Tax Refund ได้ไหมครับ",
+    "roman": "khǎaw tham Tax Refund dâi mǎi khráp",
+    "tip": "百貨公司與標示 VAT Refund for Tourists 的門市，當日同店滿 2,000 銖可憑護照辦理。",
+    "tags": ["market", "store", "pay", "help"],
+    "keywords": ["退稅", "VAT", "Tax Refund", "百貨", "護照"]
+  },
+  {
+    "id": "market-buy-this-one",
+    "zh": "決定好了，我要買這個",
+    "thai": "ผมเอาอันนี้เลยครับ",
+    "roman": "phǒm ao an-níi loei khráp",
+    "tip": "挑完商品向店員確認結帳時用。",
+    "tags": ["market", "store", "pay"],
+    "keywords": ["我要買", "就這個", "結帳"]
+  }
+]

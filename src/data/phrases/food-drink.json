@@ -1,0 +1,560 @@
+[
+  {
+    "id": "food-want-this",
+    "zh": "我要這個（指菜單／實物）",
+    "thai": "เอาอันนี้ครับ",
+    "roman": "ao an-níi khráp",
+    "tip": "點餐、夜市攤販最萬用一句，搭配手指菜單或料理即可。",
+    "tags": ["food", "drink", "market"],
+    "keywords": ["點餐", "這個", "指圖", "攤販", "點菜"],
+    "featured": true
+  },
+  {
+    "id": "food-quantity",
+    "zh": "這個要一份",
+    "thai": "เอาอันนี้หนึ่งที่ครับ",
+    "roman": "ao an-níi nùeng thîi khráp",
+    "tip": "點餐點份數用 ที่ (thîi)；飲料則常用 แก้ว (kâeo)。",
+    "tags": ["food", "numbers", "custom"],
+    "keywords": ["份數", "幾份", "一份", "兩份", "三份", "數量"],
+    "featured": true,
+    "options": [
+      {
+        "id": "qty-1",
+        "label": "1 份",
+        "zh": "這個要 1 份",
+        "thai": "เอาอันนี้หนึ่งที่ครับ",
+        "roman": "ao an-níi nùeng thîi khráp"
+      },
+      {
+        "id": "qty-2",
+        "label": "2 份",
+        "zh": "這個要 2 份",
+        "thai": "เอาอันนี้สองที่ครับ",
+        "roman": "ao an-níi sǎawng thîi khráp"
+      },
+      {
+        "id": "qty-3",
+        "label": "3 份",
+        "zh": "這個要 3 份",
+        "thai": "เอาอันนี้สามที่ครับ",
+        "roman": "ao an-níi sǎam thîi khráp"
+      },
+      {
+        "id": "qty-4",
+        "label": "4 份",
+        "zh": "這個要 4 份",
+        "thai": "เอาอันนี้สี่ที่ครับ",
+        "roman": "ao an-níi sìi thîi khráp"
+      }
+    ]
+  },
+  {
+    "id": "food-spice-level",
+    "zh": "不要辣",
+    "thai": "ไม่เผ็ดครับ",
+    "roman": "mâi phèt khráp",
+    "tip": "泰國「小辣」對多數台灣人已經很有感；真的怕辣建議直接選不辣或微辣（只放一根辣椒）。",
+    "tags": ["food", "custom"],
+    "keywords": ["辣度", "不辣", "微辣", "小辣", "辣椒", "客製"],
+    "featured": true,
+    "options": [
+      {
+        "id": "spice-none",
+        "label": "不辣",
+        "zh": "不要辣",
+        "thai": "ไม่เผ็ดครับ",
+        "roman": "mâi phèt khráp",
+        "tip": "完全不放辣椒，但部分既成咖哩基底本身仍可能微辣。"
+      },
+      {
+        "id": "spice-tiny",
+        "label": "微辣",
+        "zh": "只要一點點辣",
+        "thai": "เผ็ดนิดเดียวครับ",
+        "roman": "phèt nít-diao khráp",
+        "tip": "比「小辣」更保守，適合想提味又怕太辣時。"
+      },
+      {
+        "id": "spice-mild",
+        "label": "小辣",
+        "zh": "小辣就好",
+        "thai": "เผ็ดน้อยครับ",
+        "roman": "phèt náwy khráp"
+      },
+      {
+        "id": "spice-normal",
+        "label": "正常辣",
+        "zh": "當地正常辣度",
+        "thai": "เผ็ดปกติครับ",
+        "roman": "phèt pòk-kà-tì khráp",
+        "tip": "泰國在地標準辣度，通常相當於台灣中大辣。"
+      }
+    ]
+  },
+  {
+    "id": "food-no-ingredient",
+    "zh": "不要加香菜",
+    "thai": "ไม่ใส่ผักชีครับ",
+    "roman": "mâi sài phàk-chii khráp",
+    "tip": "點麵、炒飯、涼拌時在點餐當下直接出示最有效。",
+    "tags": ["food", "custom"],
+    "keywords": ["不要", "忌口", "香菜", "芫荽", "蔥", "花生", "味精", "蒜頭", "海鮮"],
+    "featured": true,
+    "options": [
+      {
+        "id": "no-coriander",
+        "label": "香菜",
+        "zh": "不要加香菜",
+        "thai": "ไม่ใส่ผักชีครับ",
+        "roman": "mâi sài phàk-chii khráp"
+      },
+      {
+        "id": "no-scallion",
+        "label": "蔥",
+        "zh": "不要加蔥",
+        "thai": "ไม่ใส่ต้นหอมครับ",
+        "roman": "mâi sài tôn-hǎawm khráp"
+      },
+      {
+        "id": "no-peanut",
+        "label": "花生",
+        "zh": "不要加花生",
+        "thai": "ไม่ใส่ถั่วลิสงครับ",
+        "roman": "mâi sài thùa-lí-sǒng khráp",
+        "tip": "泰式炒河粉 Pad Thai 與青木瓜沙拉常撒碎花生。"
+      },
+      {
+        "id": "no-msg",
+        "label": "味精",
+        "zh": "不要加味精",
+        "thai": "ไม่ใส่ผงชูรสครับ",
+        "roman": "mâi sài phǒng-chuu-rót khráp"
+      },
+      {
+        "id": "no-garlic",
+        "label": "蒜頭",
+        "zh": "不要加蒜頭",
+        "thai": "ไม่ใส่กระเทียมครับ",
+        "roman": "mâi sài krà-thiam khráp"
+      },
+      {
+        "id": "no-seafood",
+        "label": "海鮮",
+        "zh": "不要加海鮮",
+        "thai": "ไม่ใส่อาหารทะเลครับ",
+        "roman": "mâi sài aa-hǎan thá-lee khráp"
+      }
+    ]
+  },
+  {
+    "id": "food-meat-choice",
+    "zh": "我要豬肉的",
+    "thai": "เอาหมูครับ",
+    "roman": "ao mǔu khráp",
+    "tip": "街邊快炒店（อาหารตามสั่ง）點打拋飯、炒飯時常被問要配哪種肉。",
+    "tags": ["food", "custom"],
+    "keywords": ["豬肉", "雞肉", "牛肉", "海鮮", "不加肉", "打拋", "快炒"],
+    "options": [
+      {
+        "id": "meat-pork",
+        "label": "豬肉",
+        "zh": "我要豬肉的",
+        "thai": "เอาหมูครับ",
+        "roman": "ao mǔu khráp"
+      },
+      {
+        "id": "meat-chicken",
+        "label": "雞肉",
+        "zh": "我要雞肉的",
+        "thai": "เอาไก่ครับ",
+        "roman": "ao kài khráp"
+      },
+      {
+        "id": "meat-beef",
+        "label": "牛肉",
+        "zh": "我要牛肉的",
+        "thai": "เอาเนื้อครับ",
+        "roman": "ao núea khráp"
+      },
+      {
+        "id": "meat-seafood",
+        "label": "海鮮",
+        "zh": "我要海鮮的",
+        "thai": "เอาทะเลครับ",
+        "roman": "ao thá-lee khráp"
+      },
+      {
+        "id": "meat-none",
+        "label": "不要肉",
+        "zh": "不要加肉（純蔬菜）",
+        "thai": "ไม่ใส่เนื้อสัตว์ครับ",
+        "roman": "mâi sài núea-sàt khráp"
+      }
+    ]
+  },
+  {
+    "id": "food-dine-or-takeaway",
+    "zh": "在這裡內用",
+    "thai": "ทานที่นี่ครับ",
+    "roman": "thaan thîi-nîi khráp",
+    "tip": "小吃攤與咖啡店點單時必問，外帶常用 กลับบ้าน (klàp bâan)。",
+    "tags": ["food", "drink", "custom"],
+    "keywords": ["內用", "外帶", "帶走", "打包", "這裏吃"],
+    "featured": true,
+    "options": [
+      {
+        "id": "dine-in",
+        "label": "內用",
+        "zh": "在這裡內用",
+        "thai": "ทานที่นี่ครับ",
+        "roman": "thaan thîi-nîi khráp"
+      },
+      {
+        "id": "takeaway",
+        "label": "外帶",
+        "zh": "外帶回去",
+        "thai": "สั่งกลับบ้านครับ",
+        "roman": "sàng klàp bâan khráp"
+      }
+    ]
+  },
+  {
+    "id": "food-party-size",
+    "zh": "我們有 2 位",
+    "thai": "มาสองคนครับ",
+    "roman": "maa sǎawng khon khráp",
+    "tip": "進餐廳候位或店員詢問幾位時直接出示。",
+    "tags": ["food", "numbers"],
+    "keywords": ["幾位", "人數", "一位", "兩位", "三位", "四位", "候位"],
+    "options": [
+      {
+        "id": "party-1",
+        "label": "1 位",
+        "zh": "我只有 1 位",
+        "thai": "มาคนเดียวครับ",
+        "roman": "maa khon-diao khráp"
+      },
+      {
+        "id": "party-2",
+        "label": "2 位",
+        "zh": "我們有 2 位",
+        "thai": "มาสองคนครับ",
+        "roman": "maa sǎawng khon khráp"
+      },
+      {
+        "id": "party-3",
+        "label": "3 位",
+        "zh": "我們有 3 位",
+        "thai": "มาสามคนครับ",
+        "roman": "maa sǎam khon khráp"
+      },
+      {
+        "id": "party-4",
+        "label": "4 位",
+        "zh": "我們有 4 位",
+        "thai": "มาสี่คนครับ",
+        "roman": "maa sìi khon khráp"
+      }
+    ]
+  },
+  {
+    "id": "food-check-please",
+    "zh": "請結帳（買單）",
+    "thai": "เก็บเงินด้วยครับ",
+    "roman": "kèp ngoen dûai khráp",
+    "tip": "全泰國最自然禮貌的買單說法，比外來語 เช็คบิล 更在地；通常在座位上舉手示意即可。",
+    "tags": ["food", "drink", "pay"],
+    "keywords": ["買單", "結帳", "付錢", "帳單", "check bill"],
+    "featured": true
+  },
+  {
+    "id": "food-menu",
+    "zh": "請給我菜單",
+    "thai": "ขอเมนูหน่อยครับ",
+    "roman": "khǎaw mee-nuu nàwy khráp",
+    "tip": "坐下後若桌上沒放菜單可直接詢問。",
+    "tags": ["food", "drink", "help"],
+    "keywords": ["菜單", "menu", "看菜單"]
+  },
+  {
+    "id": "food-english-menu",
+    "zh": "請問有英文或圖片菜單嗎？",
+    "thai": "มีเมนูภาษาอังกฤษหรือมีรูปไหมครับ",
+    "roman": "mii mee-nuu phaa-sǎa ang-krìt rǔe mii rûup mǎi khráp",
+    "tip": "觀光區與商場餐廳多數備有英文或圖片版。",
+    "tags": ["food", "drink", "help"],
+    "keywords": ["英文菜單", "圖片菜單", "看不懂菜單"]
+  },
+  {
+    "id": "food-recommended",
+    "zh": "有招牌推薦菜嗎？",
+    "thai": "มีเมนูแนะนำไหมครับ",
+    "roman": "mii mee-nuu náe-nam mǎi khráp",
+    "tip": "不知道點什麼時問店員，常能點到店裡最強的菜。",
+    "tags": ["food", "drink", "help"],
+    "keywords": ["推薦", "招牌", "必點", "好吃"]
+  },
+  {
+    "id": "food-is-it-spicy",
+    "zh": "這道會辣嗎？",
+    "thai": "อันนี้เผ็ดไหมครับ",
+    "roman": "an-níi phèt mǎi khráp",
+    "tip": "指著菜單圖片或餐台上的菜直接問。",
+    "tags": ["food", "custom"],
+    "keywords": ["會辣嗎", "辣不辣", "菜單"]
+  },
+  {
+    "id": "food-has-beef",
+    "zh": "這道有含牛肉嗎？",
+    "thai": "อันนี้มีเนื้อวัวไหมครับ",
+    "roman": "an-níi mii núea-wua mǎi khráp",
+    "tip": "船麵（ก๋วยเตี๋ยวเรือ）常同時供應豬肉與牛肉湯底，不吃牛務必確認。",
+    "tags": ["food", "custom", "emergency"],
+    "keywords": ["牛肉", "不吃牛", "忌口", "船麵"]
+  },
+  {
+    "id": "food-has-pork",
+    "zh": "這道有含豬肉嗎？",
+    "thai": "อันนี้มีหมูไหมครับ",
+    "roman": "an-níi mii mǔu mǎi khráp",
+    "tip": "確認高湯或配料是否含豬肉。",
+    "tags": ["food", "custom"],
+    "keywords": ["豬肉", "不吃豬", "忌口"]
+  },
+  {
+    "id": "food-vegetarian",
+    "zh": "我吃素（不吃肉與海鮮）",
+    "thai": "ผมทานมังสวิรัติครับ",
+    "roman": "phǒm thaan mang-sà-wí-rát khráp",
+    "tip": "มังสวิรัติ 為蛋奶素；若連五辛都不吃可說 เจ (jee)。注意泰菜常含魚露或蝦醬。",
+    "tags": ["food", "custom"],
+    "keywords": ["吃素", "素食", "蔬食", "不吃肉"]
+  },
+  {
+    "id": "food-table-available",
+    "zh": "請問現在有空位嗎？",
+    "thai": "ตอนนี้มีโต๊ะว่างไหมครับ",
+    "roman": "taawn-níi mii tó wâang mǎi khráp",
+    "tip": "熱門餐廳或咖啡廳門口候位時使用。",
+    "tags": ["food", "drink", "help"],
+    "keywords": ["空位", "有位子嗎", "座位", "排隊"]
+  },
+  {
+    "id": "food-extra-rice",
+    "zh": "請多加一份白飯",
+    "thai": "ขอข้าวเปล่าเพิ่มจานนึงครับ",
+    "roman": "khǎaw khâao-plàao phôem jaan nueng khráp",
+    "tip": "ข้าวเปล่า 指白飯；若是糯米飯則為 ข้าวเหนียว (khâao-nǐao)。",
+    "tags": ["food", "custom"],
+    "keywords": ["白飯", "加飯", "米飯"]
+  },
+  {
+    "id": "food-water",
+    "zh": "請給我一瓶開水",
+    "thai": "ขอน้ำเปล่าขวดนึงครับ",
+    "roman": "khǎaw nám-plàao khùat nueng khráp",
+    "tip": "泰國餐廳通常提供瓶裝水（多半需付 10–20 銖）與另計費冰塊。",
+    "tags": ["food", "drink"],
+    "keywords": ["開水", "礦泉水", "白開水", "喝水"]
+  },
+  {
+    "id": "food-ice-bucket",
+    "zh": "請給我冰塊",
+    "thai": "ขอน้ำแข็งด้วยครับ",
+    "roman": "khǎaw nám-khǎeng dûai khráp",
+    "tip": "一般小吃店冰塊會給整杯或小桶，衛生冰廠配送多可安心使用。",
+    "tags": ["food", "drink"],
+    "keywords": ["冰塊", "加冰"]
+  },
+  {
+    "id": "food-tissue",
+    "zh": "請給我面紙／衛生紙",
+    "thai": "ขอทิชชู่หน่อยครับ",
+    "roman": "khǎaw thít-chûu nàwy khráp",
+    "tip": "路邊攤桌上常見捲筒衛生紙，沒有的話這樣問店員。",
+    "tags": ["food", "drink", "help"],
+    "keywords": ["衛生紙", "紙巾", "面紙", "餐巾紙"]
+  },
+  {
+    "id": "food-utensils",
+    "zh": "請給我湯匙和叉子",
+    "thai": "ขอช้อนส้อมหน่อยครับ",
+    "roman": "khǎaw cháawn sâawm nàwy khráp",
+    "tip": "泰國吃飯習慣右手湯匙、左手叉子輔助。",
+    "tags": ["food", "help"],
+    "keywords": ["餐具", "湯匙", "叉子"]
+  },
+  {
+    "id": "food-pack-leftovers",
+    "zh": "吃不完，可以幫我打包嗎？",
+    "thai": "ช่วยห่อกลับบ้านให้หน่อยครับ",
+    "roman": "chûai hàaw klàp bâan hâi nàwy khráp",
+    "tip": "泰國餐廳很樂意幫客人打包，夜市小吃多會用塑膠袋綁好。",
+    "tags": ["food", "custom", "help"],
+    "keywords": ["打包", "外帶", "吃不完"]
+  },
+  {
+    "id": "food-split-bill",
+    "zh": "可以分開結帳嗎？",
+    "thai": "แยกบิลได้ไหมครับ",
+    "roman": "yâek bin dâi mǎi khráp",
+    "tip": "多人同行用餐時先確認店家是否接受拆帳。",
+    "tags": ["food", "drink", "pay"],
+    "keywords": ["分開結", "拆帳", "AA", "分帳"]
+  },
+  {
+    "id": "food-delicious",
+    "zh": "非常好吃！",
+    "thai": "อร่อยมากครับ",
+    "roman": "à-ràwy mâak khráp",
+    "tip": "結帳或離店時跟老闆說這句，對方通常會非常開心。",
+    "tags": ["food", "drink", "social"],
+    "keywords": ["好吃", "美味", "讚美"]
+  },
+  {
+    "id": "drink-sweetness",
+    "zh": "不要甜（無糖 0%）",
+    "thai": "ไม่หวานครับ",
+    "roman": "mâi wǎan khráp",
+    "tip": "泰國飲料「正常甜」非常甜，習慣台灣手搖微糖的人建議選 25% 或 50%。",
+    "tags": ["drink", "custom"],
+    "keywords": ["甜度", "無糖", "微糖", "半糖", "少糖", "手搖", "泰奶", "咖啡"],
+    "featured": true,
+    "options": [
+      {
+        "id": "sweet-0",
+        "label": "無糖 0%",
+        "zh": "無糖（完全不甜）",
+        "thai": "ไม่หวานครับ",
+        "roman": "mâi wǎan khráp"
+      },
+      {
+        "id": "sweet-25",
+        "label": "微糖 25%",
+        "zh": "微糖 25%",
+        "thai": "หวานยี่สิบห้าเปอร์เซ็นต์ครับ",
+        "roman": "wǎan yîi-sìp-hâa poe-sen khráp",
+        "tip": "連鎖咖啡店與泰奶店都聽得懂百分比說法。"
+      },
+      {
+        "id": "sweet-50",
+        "label": "半糖 50%",
+        "zh": "半糖 50%",
+        "thai": "หวานห้าสิบเปอร์เซ็นต์ครับ",
+        "roman": "wǎan hâa-sìp poe-sen khráp"
+      },
+      {
+        "id": "sweet-less",
+        "label": "少糖",
+        "zh": "少糖就好",
+        "thai": "หวานน้อยครับ",
+        "roman": "wǎan náwy khráp",
+        "tip": "路邊手沖攤沒標百分比時，直接說 หวานน้อย 最自然。"
+      }
+    ]
+  },
+  {
+    "id": "drink-ice-level",
+    "zh": "少冰就好",
+    "thai": "น้ำแข็งน้อยครับ",
+    "roman": "nám-khǎeng náwy khráp",
+    "tip": "泰國冷飲預設整杯滿滿碎冰，去冰有時飲料只剩七分滿屬正常現象。",
+    "tags": ["drink", "custom"],
+    "keywords": ["冰塊", "去冰", "少冰", "正常冰", "熱飲", "咖啡", "手搖"],
+    "featured": true,
+    "options": [
+      {
+        "id": "ice-none",
+        "label": "去冰",
+        "zh": "不要加冰塊（去冰）",
+        "thai": "ไม่ใส่น้ำแข็งครับ",
+        "roman": "mâi sài nám-khǎeng khráp"
+      },
+      {
+        "id": "ice-less",
+        "label": "少冰",
+        "zh": "少冰就好",
+        "thai": "น้ำแข็งน้อยครับ",
+        "roman": "nám-khǎeng náwy khráp"
+      },
+      {
+        "id": "ice-normal",
+        "label": "正常冰",
+        "zh": "正常冰塊",
+        "thai": "น้ำแข็งปกติครับ",
+        "roman": "nám-khǎeng pòk-kà-tì khráp"
+      },
+      {
+        "id": "ice-hot",
+        "label": "做熱的",
+        "zh": "我要熱飲",
+        "thai": "เอาแบบร้อนครับ",
+        "roman": "ao bàep ráawn khráp"
+      }
+    ]
+  },
+  {
+    "id": "drink-no-condensed-milk",
+    "zh": "不要加煉乳",
+    "thai": "ไม่ใส่นมข้นหวานครับ",
+    "roman": "mâi sài nom-khôn-wǎan khráp",
+    "tip": "傳統泰式咖啡與奶茶常加入大量甜煉乳。",
+    "tags": ["drink", "custom"],
+    "keywords": ["煉乳", "不要奶", "無糖", "咖啡", "泰奶"]
+  },
+  {
+    "id": "drink-oat-milk",
+    "zh": "可以換成燕麥奶嗎？",
+    "thai": "เปลี่ยนเป็นนมโอ๊ตได้ไหมครับ",
+    "roman": "plìan pen nom-óot dâi mǎi khráp",
+    "tip": "精品咖啡店通常可加價更換燕麥奶。",
+    "tags": ["drink", "custom"],
+    "keywords": ["燕麥奶", "乳糖不耐", "植物奶", "咖啡"]
+  },
+  {
+    "id": "drink-iced-americano",
+    "zh": "我要一杯冰美式",
+    "thai": "เอาอเมริกาโน่เย็นแก้วนึงครับ",
+    "roman": "ao à-mee-rí-kaa-nôo yen kâeo nueng khráp",
+    "tip": "記得補一句 ไม่หวานครับ，否則部分平價咖啡店美式也會加糖漿。",
+    "tags": ["drink"],
+    "keywords": ["美式", "冰美式", "黑咖啡", "americano"]
+  },
+  {
+    "id": "drink-iced-latte",
+    "zh": "我要一杯冰拿鐵",
+    "thai": "เอาลาเต้เย็นแก้วนึงครับ",
+    "roman": "ao laa-têe yen kâeo nueng khráp",
+    "tip": "點冰拿鐵若怕太甜也可搭配甜度卡片一起出示。",
+    "tags": ["drink"],
+    "keywords": ["拿鐵", "冰拿鐵", "咖啡", "latte"]
+  },
+  {
+    "id": "drink-thai-tea",
+    "zh": "我要一杯冰泰式奶茶",
+    "thai": "เอาชาไทยเย็นแก้วนึงครับ",
+    "roman": "ao chaa-thai yen kâeo nueng khráp",
+    "tip": "也可以稱 ชาเย็น (chaa-yen)，是泰國最經典的橘色奶茶。",
+    "tags": ["drink"],
+    "keywords": ["泰奶", "泰式奶茶", "手標", "奶茶"]
+  },
+  {
+    "id": "drink-coconut",
+    "zh": "我要一顆冰椰子",
+    "thai": "เอามะพร้าวเย็นลูกนึงครับ",
+    "roman": "ao má-phráao yen lûuk nueng khráp",
+    "tip": "現剖椰子計算量詞用 ลูก (lûuk，顆)。",
+    "tags": ["drink", "market"],
+    "keywords": ["椰子", "椰子水", "夜市飲料"]
+  },
+  {
+    "id": "drink-straw",
+    "zh": "請給我一根吸管",
+    "thai": "ขอหลอดหน่อยครับ",
+    "roman": "khǎaw làawt nàwy khráp",
+    "tip": "超商或部分環保咖啡店需主動索取吸管。",
+    "tags": ["drink", "store", "help"],
+    "keywords": ["吸管", "飲料"]
+  }
+]

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "massage-pressure",
+    "zh": "請按輕一點",
+    "thai": "เบาหน่อยครับ",
+    "roman": "bao nàwy khráp",
+    "tip": "按摩過程中感到太痛一定要立刻講，不要硬撐以免受傷。",
+    "tags": ["massage", "custom"],
+    "keywords": ["輕一點", "重一點", "力道", "太痛", "剛好", "按摩"],
+    "featured": true,
+    "options": [
+      {
+        "id": "press-soft",
+        "label": "輕一點",
+        "zh": "請按輕一點",
+        "thai": "เบาหน่อยครับ",
+        "roman": "bao nàwy khráp"
+      },
+      {
+        "id": "press-strong",
+        "label": "重一點",
+        "zh": "可以按重一點",
+        "thai": "หนักหน่อยครับ",
+        "roman": "nàk nàwy khráp"
+      },
+      {
+        "id": "press-ok",
+        "label": "剛剛好",
+        "zh": "這個力道剛剛好",
+        "thai": "กำลังดีครับ",
+        "roman": "kam-lang dii khráp"
+      },
+      {
+        "id": "press-hurts",
+        "label": "這裡會痛",
+        "zh": "這裡會痛！",
+        "thai": "ตรงนี้เจ็บครับ",
+        "roman": "trong-níi jèp khráp"
+      }
+    ]
+  },
+  {
+    "id": "massage-focus-area",
+    "zh": "請幫我加強肩頸",
+    "thai": "เน้นบ่าไหล่หน่อยครับ",
+    "roman": "nén bàa-lài nàwy khráp",
+    "tip": "開始前直接告訴師傅你最痠痛的部位。",
+    "tags": ["massage", "custom"],
+    "keywords": ["加強", "肩頸", "背", "腰", "小腿", "腳底", "痠痛"],
+    "featured": true,
+    "options": [
+      {
+        "id": "area-shoulders",
+        "label": "肩頸",
+        "zh": "請幫我加強肩頸",
+        "thai": "เน้นบ่าไหล่หน่อยครับ",
+        "roman": "nén bàa-lài nàwy khráp"
+      },
+      {
+        "id": "area-back",
+        "label": "背部",
+        "zh": "請幫我加強背部",
+        "thai": "เน้นหลังหน่อยครับ",
+        "roman": "nén lǎng nàwy khráp"
+      },
+      {
+        "id": "area-waist",
+        "label": "腰部",
+        "zh": "請幫我加強腰部",
+        "thai": "เน้นเอวหน่อยครับ",
+        "roman": "nén eo nàwy khráp"
+      },
+      {
+        "id": "area-calves",
+        "label": "小腿",
+        "zh": "請幫我加強小腿",
+        "thai": "เน้นน่องหน่อยครับ",
+        "roman": "nén nâwng nàwy khráp"
+      },
+      {
+        "id": "area-feet",
+        "label": "腳底",
+        "zh": "請幫我加強腳底",
+        "thai": "เน้นฝ่าเท้าหน่อยครับ",
+        "roman": "nén fàa-tháo nàwy khráp"
+      }
+    ]
+  },
+  {
+    "id": "massage-duration",
+    "zh": "我要按 1 小時",
+    "thai": "นวดหนึ่งชั่วโมงครับ",
+    "roman": "nûat nùeng chûa-moong khráp",
+    "tip": "進店選療程時直接出示時長。",
+    "tags": ["massage", "numbers", "direction"],
+    "keywords": ["按摩時間", "半小時", "一小時", "90分鐘", "兩小時"],
+    "options": [
+      {
+        "id": "dur-30",
+        "label": "30 分鐘",
+        "zh": "我要按 30 分鐘",
+        "thai": "นวดสามสิบนาทีครับ",
+        "roman": "nûat sǎam-sìp naa-thii khráp"
+      },
+      {
+        "id": "dur-60",
+        "label": "1 小時",
+        "zh": "我要按 1 小時",
+        "thai": "นวดหนึ่งชั่วโมงครับ",
+        "roman": "nûat nùeng chûa-moong khráp"
+      },
+      {
+        "id": "dur-90",
+        "label": "90 分鐘",
+        "zh": "我要按 90 分鐘",
+        "thai": "นวดหนึ่งชั่วโมงครึ่งครับ",
+        "roman": "nûat nùeng chûa-moong khrûeng khráp"
+      },
+      {
+        "id": "dur-120",
+        "label": "2 小時",
+        "zh": "我要按 2 小時",
+        "thai": "นวดสองชั่วโมงครับ",
+        "roman": "nûat sǎawng chûa-moong khráp"
+      }
+    ]
+  },
+  {
+    "id": "massage-thai",
+    "zh": "我想做泰式古法按摩",
+    "thai": "อยากนวดแผนไทยครับ",
+    "roman": "yàak nûat phǎen-thai khráp",
+    "tip": "通常不塗油、穿寬鬆衣褲，著重指壓與伸展。",
+    "tags": ["massage"],
+    "keywords": ["泰式按摩", "古法", "全身按摩"]
+  },
+  {
+    "id": "massage-foot",
+    "zh": "我想做腳底按摩",
+    "thai": "อยากนวดเท้าครับ",
+    "roman": "yàak nûat tháo khráp",
+    "tip": "走一整天逛街後最放鬆，通常還會帶到小腿與最後幾分鐘肩頸。",
+    "tags": ["massage"],
+    "keywords": ["腳底按摩", "足部", "腳痠"]
+  },
+  {
+    "id": "massage-oil",
+    "zh": "我想做精油按摩",
+    "thai": "อยากนวดน้ำมันครับ",
+    "roman": "yàak nûat nám-man khráp",
+    "tip": "比泰式古法柔和放鬆，通常在獨立或拉簾隔間內進行。",
+    "tags": ["massage"],
+    "keywords": ["精油", "油壓", "SPA", "芳療"]
+  },
+  {
+    "id": "massage-available-now",
+    "zh": "現在可以直接按嗎？",
+    "thai": "ตอนนี้มีหมอว่างไหมครับ",
+    "roman": "taawn-níi mii mǎaw wâang mǎi khráp",
+    "tip": "泰國習慣稱呼按摩師傅為 หมอ (mǎaw，師傅／醫師)，非常自然禮貌。",
+    "tags": ["massage", "help"],
+    "keywords": ["預約", "現在有空嗎", "直接按", "排隊"]
+  },
+  {
+    "id": "massage-skip-here",
+    "zh": "這裡不用按（有舊傷／怕痛）",
+    "thai": "ไม่ต้องนวดตรงนี้ครับ",
+    "roman": "mâi tâwng nûat trong-níi khráp",
+    "tip": "一邊指著避開部位一邊出示或播音。",
+    "tags": ["massage", "custom"],
+    "keywords": ["不要按", "避開", "受傷"]
+  },
+  {
+    "id": "massage-skip-head",
+    "zh": "不用按頭，謝謝",
+    "thai": "ไม่ต้องนวดหัวครับ",
+    "roman": "mâi tâwng nûat hǔa khráp",
+    "tip": "如果剛整理好頭髮或不喜歡按頭皮可先告知。",
+    "tags": ["massage", "custom"],
+    "keywords": ["不按頭", "頭髮", "避開"]
+  },
+  {
+    "id": "massage-feels-great",
+    "zh": "按得很舒服，謝謝你！",
+    "thai": "สบายมากครับ ขอบคุณครับ",
+    "roman": "sà-baai mâak khráp, khàawp-khun khráp",
+    "tip": "結束遞小費（一般平價店約 50–100 銖紙鈔，避免給零錢硬幣）時一起說。",
+    "tags": ["massage", "social"],
+    "keywords": ["舒服", "小費", "謝謝師傅"]
+  },
+  {
+    "id": "hotel-checkin",
+    "zh": "我有訂房，要辦理入住",
+    "thai": "จองห้องไว้ครับ ขอเช็คอินครับ",
+    "roman": "jaawng hâwng wái khráp, khǎaw chék-in khráp",
+    "tip": "連同護照與訂房憑證一起交給櫃檯。",
+    "tags": ["hotel"],
+    "keywords": ["入住", "check in", "櫃檯", "訂房"],
+    "featured": true
+  },
+  {
+    "id": "hotel-checkout",
+    "zh": "我要辦理退房",
+    "thai": "ขอเช็คเอาท์ครับ",
+    "roman": "khǎaw chék-áo khráp",
+    "tip": "歸還房卡並確認是否有押金需退還。",
+    "tags": ["hotel", "pay"],
+    "keywords": ["退房", "check out", "還房卡"]
+  },
+  {
+    "id": "hotel-store-luggage",
+    "zh": "可以先寄放行李嗎？",
+    "thai": "ฝากกระเป๋าไว้ก่อนได้ไหมครับ",
+    "roman": "fàak krà-pǎo wái kàawn dâi mǎi khráp",
+    "tip": "提前抵達或退房後去逛街時超常用，記得收好領取號碼牌。",
+    "tags": ["hotel", "help"],
+    "keywords": ["寄放行李", "行李", "退房後"],
+    "featured": true
+  },
+  {
+    "id": "hotel-pickup-luggage",
+    "zh": "我來拿寄放的行李",
+    "thai": "มารับกระเป๋าที่ฝากไว้ครับ",
+    "roman": "maa ráp krà-pǎo thîi fàak wái khráp",
+    "tip": "出示行李牌同時說這句。",
+    "tags": ["hotel", "help"],
+    "keywords": ["領行李", "拿行李"]
+  },
+  {
+    "id": "hotel-amenities",
+    "zh": "請多給我一條毛巾",
+    "thai": "ขอผ้าเช็ดตัวเพิ่มครับ",
+    "roman": "khǎaw phâa-chét-tua phôem khráp",
+    "tip": "打電話給櫃檯或遇到房務人員時直接出示。",
+    "tags": ["hotel", "custom", "help"],
+    "keywords": ["毛巾", "水", "衛生紙", "吹風機", "衣架", "備品", "房務"],
+    "options": [
+      {
+        "id": "am-towel",
+        "label": "毛巾",
+        "zh": "請多給我一條毛巾",
+        "thai": "ขอผ้าเช็ดตัวเพิ่มครับ",
+        "roman": "khǎaw phâa-chét-tua phôem khráp"
+      },
+      {
+        "id": "am-water",
+        "label": "瓶裝水",
+        "zh": "請多給我瓶裝水",
+        "thai": "ขอน้ำดื่มเพิ่มครับ",
+        "roman": "khǎaw nám-dùem phôem khráp"
+      },
+      {
+        "id": "am-tissue",
+        "label": "衛生紙",
+        "zh": "請多給我衛生紙",
+        "thai": "ขอทิชชู่เพิ่มครับ",
+        "roman": "khǎaw thít-chûu phôem khráp"
+      },
+      {
+        "id": "am-dryer",
+        "label": "吹風機",
+        "zh": "請問可以借吹風機嗎？",
+        "thai": "ขอไดร์เป่าผมหน่อยครับ",
+        "roman": "khǎaw dai-pào-phǒm nàwy khráp"
+      },
+      {
+        "id": "am-hanger",
+        "label": "衣架",
+        "zh": "請多給我幾個衣架",
+        "thai": "ขอไม้แขวนเสื้อเพิ่มครับ",
+        "roman": "khǎaw mái-khwǎen-sûea phôem khráp"
+      }
+    ]
+  },
+  {
+    "id": "hotel-wifi",
+    "zh": "請問 Wi-Fi 密碼是什麼？",
+    "thai": "รหัสไวไฟคืออะไรครับ",
+    "roman": "rá-hàt wai-fai khue à-rai khráp",
+    "tip": "飯店或咖啡廳皆適用。",
+    "tags": ["hotel", "drink", "help"],
+    "keywords": ["wifi", "密碼", "網路", "上網"]
+  },
+  {
+    "id": "hotel-breakfast-time",
+    "zh": "早餐幾點開始供應？",
+    "thai": "อาหารเช้าเริ่มกี่โมงครับ",
+    "roman": "aa-hǎan cháo rôem kìi moong khráp",
+    "tip": "辦理入住時順便問清楚時間與樓層。",
+    "tags": ["hotel", "direction"],
+    "keywords": ["早餐", "幾點", "吃早餐"]
+  },
+  {
+    "id": "hotel-late-checkout",
+    "zh": "請問可以延後退房嗎？",
+    "thai": "ขอเช็คเอาท์ช้าหน่อยได้ไหมครับ",
+    "roman": "khǎaw chék-áo cháa nàwy dâi mǎi khráp",
+    "tip": "多半視當日房況而定，延後 1 小時有時免費，更久可能需要加價。",
+    "tags": ["hotel", "direction", "help"],
+    "keywords": ["延退", "延後退房", "late checkout"]
+  },
+  {
+    "id": "hotel-ac-broken",
+    "zh": "房間冷氣不冷",
+    "thai": "แอร์ในห้องไม่เย็นครับ",
+    "roman": "ae nai hâwng mâi yen khráp",
+    "tip": "請櫃檯派房務或工程人員檢查。",
+    "tags": ["hotel", "help"],
+    "keywords": ["冷氣壞了", "不冷", "空調"]
+  },
+  {
+    "id": "hotel-no-hot-water",
+    "zh": "房間沒有熱水",
+    "thai": "ห้องไม่มีน้ำอุ่นครับ",
+    "roman": "hâwng mâi mii nám-ùn khráp",
+    "tip": "有些平價旅宿浴室外會有獨立電熱水器開關，也可先檢查。",
+    "tags": ["hotel", "help"],
+    "keywords": ["熱水", "洗澡", "冷水"]
+  },
+  {
+    "id": "hotel-keycard-issue",
+    "zh": "房卡感應開不了門",
+    "thai": "คีย์การ์ดเปิดประตูไม่ได้ครับ",
+    "roman": "khii-káat pòet prà-tuu mâi dâi khráp",
+    "tip": "請櫃檯幫忙重新消磁設定房卡。",
+    "tags": ["hotel", "help"],
+    "keywords": ["房卡", "門打不開", "消磁"]
+  },
+  {
+    "id": "hotel-no-cleaning",
+    "zh": "今天不用打掃房間",
+    "thai": "วันนี้ไม่ต้องทำความสะอาดห้องครับ",
+    "roman": "wan-níi mâi tâwng tham khwaam-sà-àat hâwng khráp",
+    "tip": "若房務敲門想整理房間，但你在休息時用。",
+    "tags": ["hotel", "custom"],
+    "keywords": ["不用打掃", "勿擾", "房務"]
+  },
+  {
+    "id": "hotel-call-taxi",
+    "zh": "可以幫我叫計程車嗎？",
+    "thai": "ช่วยเรียกแท็กซี่ให้หน่อยได้ไหมครับ",
+    "roman": "chûai rîak tháek-sîi hâi nàwy dâi mǎi khráp",
+    "tip": "下雨或趕機場時請飯店門房協助叫車最省事。",
+    "tags": ["hotel", "transport", "help"],
+    "keywords": ["叫車", "計程車", "機場"]
+  },
+  {
+    "id": "hotel-nearby-711",
+    "zh": "附近有 7-11 便利商店嗎？",
+    "thai": "แถวนี้มีเซเว่นไหมครับ",
+    "roman": "thǎeo-níi mii see-wên mǎi khráp",
+    "tip": "泰國人幾乎都直接稱便利商店為 เซเว่น (7-11)。",
+    "tags": ["hotel", "store", "direction"],
+    "keywords": ["7-11", "小七", "便利商店", "超商", "附近"]
+  },
+  {
+    "id": "store-heat-up",
+    "zh": "請幫我微波加熱",
+    "thai": "ช่วยอุ่นให้หน่อยครับ",
+    "roman": "chûai ùn hâi nàwy khráp",
+    "tip": "泰國 7-11 買熱壓吐司、便當或漢堡時，店員常問 เวฟไหม (要微波嗎)。",
+    "tags": ["store", "food", "custom"],
+    "keywords": ["7-11", "小七", "加熱", "微波", "熱壓吐司"],
+    "featured": true
+  },
+  {
+    "id": "store-no-heat",
+    "zh": "不用加熱，謝謝",
+    "thai": "ไม่ต้องอุ่นครับ ขอบคุณครับ",
+    "roman": "mâi tâwng ùn khráp, khàawp-khun khráp",
+    "tip": "要帶回飯店晚點吃時回覆店員。",
+    "tags": ["store", "custom"],
+    "keywords": ["不用加熱", "不微波", "7-11"]
+  },
+  {
+    "id": "store-toast-crispy",
+    "zh": "熱壓吐司請幫我烤酥一點",
+    "thai": "ปิ้งให้กรอบหน่อยครับ",
+    "roman": "pîng hâi kràawp nàwy khráp",
+    "tip": "7-11 必吃的起司火腿熱壓吐司，烤酥一點更好吃。",
+    "tags": ["store", "food", "custom"],
+    "keywords": ["熱壓吐司", "7-11", "小七", "烤酥"]
+  },
+  {
+    "id": "store-ice-cup",
+    "zh": "我要一杯冰塊杯",
+    "thai": "เอาแก้วน้ำแข็งแก้วนึงครับ",
+    "roman": "ao kâeo nám-khǎeng kâeo nueng khráp",
+    "tip": "泰國超商冷凍櫃旁都有賣封膜冰塊杯，配瓶裝飲料超消暑。",
+    "tags": ["store", "drink"],
+    "keywords": ["冰塊杯", "7-11", "冰塊"]
+  },
+  {
+    "id": "store-where-item",
+    "zh": "請問這個商品放在哪裡？",
+    "thai": "อันนี้อยู่ตรงไหนครับ",
+    "roman": "an-níi yùu trong-nǎi khráp",
+    "tip": "拿著手機上的商品照片直接問超商或藥妝店員最快速。",
+    "tags": ["store", "market", "direction", "help"],
+    "keywords": ["在哪裡", "找東西", "貨架", "藥妝", "Big C"]
+  },
+  {
+    "id": "store-mosquito-spray",
+    "zh": "請問有賣防蚊液嗎？",
+    "thai": "มีสเปรย์กันยุงไหมครับ",
+    "roman": "mii sà-pree kan-yung mǎi khráp",
+    "tip": "7-11 常見粉紅瓶 Soffell 防蚊液，便宜又有效。",
+    "tags": ["store", "emergency", "help"],
+    "keywords": ["防蚊液", "蚊子", "Soffell", "7-11", "藥妝"]
+  },
+  {
+    "id": "store-sunscreen",
+    "zh": "請問有賣防曬乳嗎？",
+    "thai": "มีครีมกันแดดไหมครับ",
+    "roman": "mii khriim kan-dàet mǎi khráp",
+    "tip": "超商也有賣隨身小包防曬乳，臨時忘記帶很方便。",
+    "tags": ["store", "help"],
+    "keywords": ["防曬", "太陽", "藥妝", "7-11"]
+  },
+  {
+    "id": "store-buy-one-get-one",
+    "zh": "這個是買一送一嗎？",
+    "thai": "อันนี้ซื้อหนึ่งแถมหนึ่งใช่ไหมครับ",
+    "roman": "an-níi súe nùeng thǎem nùeng châi mǎi khráp",
+    "tip": "藥妝店 Boots / Watsons 與超市常見促銷，結帳前先確認是否限會員。",
+    "tags": ["store", "market", "pay"],
+    "keywords": ["買一送一", "特價", "促銷", "藥妝", "Big C"]
+  },
+  {
+    "id": "store-chopsticks-spoon",
+    "zh": "請給我免洗筷和湯匙",
+    "thai": "ขอตะเกียบกับช้อนหน่อยครับ",
+    "roman": "khǎaw tà-kìap kàp cháawn nàwy khráp",
+    "tip": "超商買泡麵或便當帶回飯店吃時向店員索取。",
+    "tags": ["store", "food", "help"],
+    "keywords": ["筷子", "湯匙", "餐具", "7-11", "泡麵"]
+  }
+]
